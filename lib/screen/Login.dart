@@ -77,12 +77,12 @@ class _LoginPage extends State<LoginPage> {
                         fontSize: 20,
                         color: Colors.white
                     ),
-                    backgroundColor: Colors.deepPurple
+                    backgroundColor: Colors.black
                 ),
                 onPressed: (){
                   _logar();
                 },
-                child: Text("Login")
+                child: Text("Login", selectionColor: Colors.white,)
             ),
           ],
         ),

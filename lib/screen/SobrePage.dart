@@ -15,7 +15,7 @@ class _SobrePage extends State<SobrePage>{
     return Scaffold(
       appBar: AppBar(),
       drawer: MenuComponent(),
-      body: Center(
+      body: SingleChildScrollView(
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -45,6 +45,7 @@ class _SobrePage extends State<SobrePage>{
                 Text("● Aprender a criar componentes reutilizáveis (menu)."),
                 Text("● Usar SnackBar/Dialog para feedback ao usuário."),
                 Text("● Consolidar conceitos de layout, imagens e lógica condicional."),
+                Text("● Avaliação de Aprendizado."),
               ],
             ),
 

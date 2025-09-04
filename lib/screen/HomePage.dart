@@ -18,7 +18,6 @@ class _HomePage extends State<HomePage>{
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: Text("Drawer"),
       ),
       drawer: MenuComponent(),
       body: Center(

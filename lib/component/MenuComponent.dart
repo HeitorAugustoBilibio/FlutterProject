@@ -1,6 +1,6 @@
+import 'package:atividade_flutter/screen/CalculadoraPage.dart';
 import 'package:atividade_flutter/screen/HomePage.dart';
 import 'package:atividade_flutter/screen/SobrePage.dart';
-import 'package:atividade_flutter/screen/SorteioPage.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
@@ -24,11 +24,11 @@ class MenuComponent extends StatelessWidget{
               },
             ),
             ListTile(
-              title: Text("Sorteio"),
+              title: Text("Calculadora"),
               onTap: (){
                 Navigator.push(context,
                     MaterialPageRoute(builder: (context) =>
-                        SorteioPage()));
+                        CalculadoraPage()));
               },
             ),
             ListTile(
